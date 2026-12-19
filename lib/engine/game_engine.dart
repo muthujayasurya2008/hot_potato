@@ -63,6 +63,8 @@ class GameEngine extends ChangeNotifier {
     return null;
   }
 
+  Bomb? bombById(String id) => _bomb(id);
+
   Player playerById(String id) => players.firstWhere((p) => p.id == id);
 
   Bomb? _bomb(String id) {
