@@ -160,7 +160,7 @@ void main() {
     expect(engine.holdRemaining(b), const Duration(seconds: 10));
   });
 
-    test('double bomb needs 3 players', () {
+      test('double bomb needs 3 players', () {
     engine = GameEngine();
     expect(
       engine.start(
@@ -169,3 +169,4 @@ void main() {
       isNotNull,
     );
   });
+}
