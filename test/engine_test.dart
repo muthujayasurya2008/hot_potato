@@ -160,14 +160,12 @@ void main() {
     expect(engine.holdRemaining(b), const Duration(seconds: 10));
   });
 
-  test('double bomb needs 3 players', () {
-    final e = GameEngine();
+    test('double bomb needs 3 players', () {
+    engine = GameEngine();
     expect(
-      e.start(
+      engine.start(
           roster: const [Player('a', 'A'), Player('b', 'B')],
           type: MatchType.double),
       isNotNull,
     );
-    e.dispose();
   });
-}
